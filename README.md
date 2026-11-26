@@ -12,13 +12,12 @@ Sábados de 10 a 13hs
 |---|---|
 | `clase1_alumnos.ipynb` | Notebook de la Clase 1: datos, variables y colecciones. Lo completamos en clase |
 | `clase1_repaso.ipynb` | Repaso para hacer durante la semana, desde cero, con autoevaluación |
-| `clase2_parte1_repaso_modulo1_alumnos.ipynb` | Clase 2 · Parte 1: repaso del Módulo 1 (variables, colecciones, control de flujo y listas por comprensión) |
-| `clase2_parte2_funciones_alumnos.ipynb` | Clase 2 · Parte 2: Módulo 2 (funciones, argumentos, `map`/`filter`, `lambda`, `sorted` y módulos) |
-| `clase3_parte1_repaso_alumnos.ipynb` | Clase 3 · Parte 1: repaso del Módulo 2 |
-| `clase3_parte2_numpy_alumnos.ipynb` | Clase 3 · Parte 2: Módulo 3 (NumPy: arrays, vectorización, broadcasting, máscaras y agregaciones) |
-| `clase4_parte1_repaso_numpy_alumnos.ipynb` | Clase 4 · Parte 1: repaso de NumPy |
-| `clase4_parte2_pandas_v2_alumnos.ipynb` | Clase 4 · Parte 2: Módulo 4 (pandas: Series, DataFrame, lectura de CSV, EDA, `loc`/`iloc`, filtros, índices, operaciones y estadísticas) |
-| `titanic.csv` | Datos del Titanic que se usan en la Clase 4 (pandas) |
+| `Clase2_Parte1_Repaso_Modulo1_alumnos.ipynb` | Clase 2 · Parte 1: repaso del Módulo 1 (variables, colecciones, control de flujo y listas por comprensión) |
+| `Clase2_Parte2_Modulo2_Funciones_alumnos.ipynb` | Clase 2 · Parte 2: Módulo 2 (funciones, argumentos, `map`/`filter`, `lambda`, `sorted` y módulos) |
+| `Clase3_Parte1_Repaso_alumnos.ipynb` | Clase 3 · Parte 1: repaso del Módulo 2 |
+| `Clase3_Parte2_NumPy_alumnos.ipynb` | Clase 3 · Parte 2: Módulo 3 (NumPy: arrays, vectorización, broadcasting, máscaras y agregaciones) |
+| `Clase4_Parte1_Repaso_NumPy_alumnos.ipynb` | Clase 4 · Parte 1: repaso de NumPy |
+| `Clase4_Parte2_Pandas_v2_alumnos.ipynb` | Clase 4 · Parte 2: Módulo 4 (pandas: Series, DataFrame, lectura de CSV, EDA, `loc`/`iloc`, filtros, índices, operaciones y estadísticas) |
 
 > Cada semana se suman nuevos notebooks.
 
@@ -45,12 +44,12 @@ Hacé clic en el botón de cada notebook:
 |---|---|
 | Clase 1 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase1_alumnos.ipynb) |
 | Repaso | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase1_repaso.ipynb) |
-| Clase 2 · Parte 1 (repaso Módulo 1) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase2_parte1_repaso_modulo1_alumnos.ipynb) |
-| Clase 2 · Parte 2 (Módulo 2: funciones) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase2_parte2_funciones_alumnos.ipynb) |
-| Clase 3 · Parte 1 (repaso Módulo 2) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase3_parte1_repaso_alumnos.ipynb) |
-| Clase 3 · Parte 2 (Módulo 3: NumPy) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase3_parte2_numpy_alumnos.ipynb) |
-| Clase 4 · Parte 1 (repaso NumPy) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase4_parte1_repaso_numpy_alumnos.ipynb) |
-| Clase 4 · Parte 2 (Módulo 4: pandas) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/clase4_parte2_pandas_v2_alumnos.ipynb) |
+| Clase 2 · Parte 1 (repaso Módulo 1) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/Clase2_Parte1_Repaso_Modulo1_alumnos.ipynb) |
+| Clase 2 · Parte 2 (Módulo 2: funciones) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/Clase2_Parte2_Modulo2_Funciones_alumnos.ipynb) |
+| Clase 3 · Parte 1 (repaso Módulo 2) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/Clase3_Parte1_Repaso_alumnos.ipynb) |
+| Clase 3 · Parte 2 (Módulo 3: NumPy) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/Clase3_Parte2_NumPy_alumnos.ipynb) |
+| Clase 4 · Parte 1 (repaso NumPy) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/Clase4_Parte1_Repaso_NumPy_alumnos.ipynb) |
+| Clase 4 · Parte 2 (Módulo 4: pandas) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aibarrera/Python_Analisis_de_Datos_86215/blob/main/Clase4_Parte2_Pandas_v2_alumnos.ipynb) |
 
 ### Cómo se usa
 1. **Iniciá sesión** con tu cuenta de Google si te lo pide.
@@ -64,12 +63,7 @@ Hacé clic en el botón de cada notebook:
 > 💡 Si en el notebook aparece un **error** en rojo, no pasa nada: leé la **última línea**, dice qué falló.
 
 ### 📊 Clase 4 (pandas): el archivo `titanic.csv`
-El notebook de pandas lee el archivo **`titanic.csv`**.
-- **En Colab:** no hace falta subir nada. Si el archivo no está, el notebook lo descarga solo desde internet.
-- **Si querés usar el archivo de este repositorio:** descargalo desde GitHub (botón **Download raw file**) y subilo a Colab desde el panel de archivos de la izquierda (ícono de carpeta → **Subir**). Tiene que quedar en la misma carpeta que el notebook.
-- **En tu computadora:** poné `titanic.csv` en la misma carpeta que el notebook.
-
-> ⚠️ Los archivos que subís a Colab **se borran al cerrar la sesión**: si volvés otro día, hay que subirlos de nuevo.
+El notebook de pandas trabaja con los datos del Titanic (`titanic.csv`). **En Colab no hace falta subir nada:** si el archivo no está, el notebook lo descarga solo desde internet. Necesitás conexión a internet y ejecutar la celda de lectura de datos.
 
 ---
 
@@ -89,7 +83,6 @@ Es **JupyterLite**: una versión de Jupyter que corre **dentro de tu navegador**
 ### Para tener en cuenta
 - Tu trabajo **se guarda en el navegador**, no en la nube. Para conservarlo, **descargá el notebook** (clic derecho sobre el archivo → **Download**).
 - Es más lento que Colab y algunas librerías pueden no estar disponibles o necesitar instalación.
-- Para la Clase 4 (pandas), subí también `titanic.csv` junto al notebook, porque acá la descarga automática puede no funcionar.
 - Si cambiás de navegador o borrás los datos del sitio, el trabajo puede perderse.
 
 ---
@@ -117,10 +110,9 @@ Durante la semana vamos a ver y a profundizar en cómo trabajar **en tu computad
 - [Encuesta de Sueldos 2026.01 · OpenQube](https://sueldos.openqube.io/encuesta-sueldos-2026.01/): datos reales que usamos como ejemplo.
 - [Documentación de NumPy](https://numpy.org/doc/stable/): referencia oficial (Clases 3 y 4).
 - [Documentación de pandas](https://pandas.pydata.org/docs/): referencia oficial (Clase 4).
-- [Intro to data structures · pandas](https://pandas.pydata.org/docs/user_guide/dsintro.html): Series y DataFrame, de donde salen las definiciones del notebook.
 
 ## 📝 Sobre el material
-Los datos de ejemplo son **ficticios** (la cadena de tiendas **ModaSur** de las Clases 2 y 3), salvo los números de la Encuesta de Sueldos, que se citan con su fuente, y el **Titanic** de la Clase 4 (`titanic.csv`), que es un dataset público muy usado para aprender análisis de datos.
+Los datos de ejemplo son **ficticios** (la cadena de tiendas **ModaSur** de las Clases 2, 3 y del repaso de la Clase 4), salvo los números de la Encuesta de Sueldos, que se citan con su fuente, y el **Titanic** de la Clase 4 (pandas), un dataset público muy usado para aprender análisis de datos.
 
 En la Clase 2, la parte 2 crea un archivo `modulo_modasur.py` al ejecutarse (con `%%writefile`): no hace falta descargarlo, el propio notebook lo genera.
 
